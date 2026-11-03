@@ -1,4 +1,4 @@
-package ElectronicLibraryJava;
+package models;
 
 public class BookIssue {
     private int id;
@@ -22,10 +22,46 @@ public class BookIssue {
         this.status = status;
     }
 
-    public void returnBook(String returnDate) {
+    public int getId() {
+        return id;
+    }
+
+    public int getReaderId() {
+        return readerId;
+    }
+
+    public int getBookId() {
+        return bookId;
+    }
+
+    public String getIssueDate() {
+        return issueDate;
+    }
+
+    public String getReturnDate() {
+        return returnDate;
+    }
+
+    public String getStatus() {
+        return status;
     }
 
     public void extendReturnDate(String newReturnDate) {
+        if ("Issued".equals(status)) {
+            returnDate = newReturnDate;
+        }
+    }
+
+    public void returnBook() {
+        status = "Returned";
+    }
+
+    void closeIssue() {
+        status = "Closed";
+    }
+
+    private boolean isIssued() {
+        return "Issued".equals(status);
     }
 
     @Override

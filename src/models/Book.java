@@ -1,4 +1,4 @@
-package ElectronicLibraryJava;
+package models;
 
 public class Book {
     private int id;
@@ -21,11 +21,46 @@ public class Book {
         this.status = status;
     }
 
-    public void updateInformation(String title, String author,
-                                  int year, int categoryId) {
+    public int getId() {
+        return id;
     }
 
-    public void changeStatus(String status) {
+    public String getTitle() {
+        return title;
+    }
+
+    public String getAuthor() {
+        return author;
+    }
+
+    public int getYear() {
+        return year;
+    }
+
+    public int getCategoryId() {
+        return categoryId;
+    }
+
+    public String getStatus() {
+        return status;
+    }
+
+    public void updateInformation(String title, String author, int year) {
+        this.title = title;
+        this.author = author;
+        this.year = year;
+    }
+
+    void markAsIssued() {
+        status = "Issued";
+    }
+
+    void markAsAvailable() {
+        status = "Available";
+    }
+
+    private boolean hasValidYear() {
+        return year > 0;
     }
 
     @Override
