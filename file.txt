@@ -1,0 +1,5 @@
+java -cp bin college.java.kushnirenko.practical12.college.java.kushnirenko.basic1.WorkFile > output.txt
+cd C:\Users\messs\IdeaProjects\peter
+cd C:\Users\messs\IdeaProjects\peter
+cd C:\Users\messs\IdeaProjects\peter
+java -cp out\production\peter college.java.kushnirenko.practical12.college.java.kushnirenko.basic1.WorkFile > output.txt
